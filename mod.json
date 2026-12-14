@@ -1,0 +1,20 @@
+{
+	"geode": "4.6.0",
+	"gd": "2.2074",
+	"version": "v1.0.0",
+	"id": "kamu.neon-deco",
+	"name": "Neon Deco",
+	"developer": "Kamu",
+	"description": "Deco otomatis di editor dengan UI neon: pilih block, tekan DECO, atur Glow/Orb, Acak, lalu Pilih.",
+	"tags": ["editor", "utility", "customization"],
+	"settings": {
+		"orb-object-id": {
+			"type": "int",
+			"name": "ID objek Orb deco",
+			"description": "ID objek yang dipakai sebagai 'orb' saat Orb ON. 0 = pakai bentuk berlian bawaan. Isi ID objek bulat dekorasi pilihanmu.",
+			"default": 0,
+			"min": 0,
+			"max": 5000
+		}
+	}
+}
